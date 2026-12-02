@@ -4,8 +4,6 @@
 [![Instituição: UnB](https://img.shields.io/badge/Institui%C3%A7%C3%A3o-UnB-green.svg)](https://unb.br/)
 [![Laboratório: L--VIS](https://img.shields.io/badge/Laborat%C3%B3rio-L--VIS-purple.svg)](https://github.com/L-VIS)
 
-> *Título provisório — o nome definitivo ainda será escolhido.*
->
 > **Programa**: PIBIT (Iniciação em Desenvolvimento Tecnológico e Inovação)  
 > **Laboratório**: L-VIS — Laboratório de Visualização, Interação e Simulação  
 > **Instituição**: Universidade de Brasília (UnB)  
