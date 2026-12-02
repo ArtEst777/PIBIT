@@ -113,6 +113,11 @@ A lista de materiais foi atualizada para a **versão 4.1**, com links diretos ve
 │   ├── Vybronics-VC0834B010F-datasheet.pdf                 # Datasheet do motor vibrotátil ERM moeda 8×3.4 mm (VC0834B010F)
 │   ├── NDS7002A-D.PDF                                      # Datasheet do MOSFET canal N SMD NDS7002A (SOT-23 / driver ERM)
 │   └── 1N4148.PDF                                          # Datasheet do diodo rápido 1N4148 (proteção flyback do motor)
+├── Modelos 3d/                                             # Modelos CAD/impressão 3D do eFlesh e suportes
+│   ├── Eflesh - Cortada ao meio.stl                        # Malha STL da geometria cut-cell adaptada
+│   ├── Eflesh - Preparado2.0.3mf                           # Projeto 3MF preparado para fatiamento/impressão em TPU 95A
+│   ├── Eflesh Adaptado com imã N52.jpg                     # Registro visual da adaptação com ímã de neodímio N52
+│   └── Suporte TLV493D.png                                 # Imagem/referência do suporte para o magnetômetro TLV493D
 ├── docs/
 │   ├── PROJETO_PIBIT.md                                    # Proposta técnica e registro detalhado de decisões
 │   ├── Catalogo_Fontes_PIBIT.xlsx                          # Catálogo com 99 fontes bibliográficas categorizadas
