@@ -96,9 +96,8 @@ A lista de materiais foi atualizada para a **versão 4.1**, com links diretos ve
 | **Placa Universal / Breakouts (Opção B)** | **R$ 248,24** | **R$ 430,22** | Breakouts Qwiic (AliExpress), Perfboard/1N4148/ERM (Eletrogate / Contato PRO DF), ESP32 DevKit V1 (RoboCore 2-3d) |
 | **PCB Customizada SMD (Opção A)** | **R$ 339,81** | **R$ 453,47** | CIs TLV493D-A1B6 (DigiKey), NDS7002A/ESP32-WROOM-32U/N52 (ML Full 24-48h), PCB lote JLCPCB |
 
-*Planilhas orçamentárias disponíveis no repositório:*
+*Planilha orçamentária oficial:*
 - [`BOM/BOM.xlsx`](BOM/BOM.xlsx): Planilha executiva oficial com 4 cenários dinâmicos, cards de KPI, rateio por subsistema e caderno de notas técnicas.
-- [`BOM/pesquisa-precos-eflesh-lvis-v4.xlsx`](BOM/pesquisa-precos-eflesh-lvis-v4.xlsx): Planilha de pesquisa de preços v4.0 com comparativo Opção A vs Opção B e links ativos para Brasília - DF.
 - Para recalcular a planilha com novas taxas de câmbio ou preços: `py BOM/gerar_bom.py BOM/BOM.xlsx`.
 
 ---
@@ -108,7 +107,6 @@ A lista de materiais foi atualizada para a **versão 4.1**, com links diretos ve
 ```text
 ├── BOM/
 │   ├── BOM.xlsx                                            # Planilha orçamentária executiva (4 cenários, KPIs e fórmulas)
-│   ├── pesquisa-precos-eflesh-lvis-v4.xlsx                 # Pesquisa de preços v4.0 com links e logística Brasília - DF
 │   └── gerar_bom.py                                        # Script gerador da planilha BOM com validação automática
 ├── Datasheet/
 │   ├── infineon-tlv493d-a1b6-datasheet-en.pdf              # Datasheet do magnetômetro 3D Infineon TLV493D-A1B6
