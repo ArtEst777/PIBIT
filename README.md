@@ -87,14 +87,14 @@ Tarefas de validação: **aperto controlado**, **detecção de deslizamento** e 
 
 ---
 
-## 💰 Custos por Cenário ([BOM/BOM.xlsx](BOM/BOM.xlsx)) — Atualização v4.0 (Brasília - DF)
+## 💰 Custos por Cenário ([BOM/BOM.xlsx](BOM/BOM.xlsx)) — Atualização v4.1 (Brasília - DF)
 
-A lista de materiais foi atualizada para a **versão 4.0**, calibrada com fornecedores nacionais (RoboCore, Eletrogate, HU Infinito, 3D Fila e Mercado Livre Full) e internacionais (DigiKey, AliExpress), considerando prazos e fretes otimizados para **Brasília - DF**:
+A lista de materiais foi atualizada para a **versão 4.1**, com links diretos verificados para fornecedores nacionais (RoboCore, Eletrogate, MakerHero, 3D Fila, Baú da Eletrônica, Mercado Livre Full), internacionais (DigiKey, AliExpress) e **retirada local em Brasília - DF** (**HU Infinito** na CLN 205 Asa Norte e **Contato PRO** na EQS 310/311 Asa Sul e Taguatinga):
 
 | Cenário / Arquitetura | 1 Dedo (Bancada Inicial) | 3 Dedos (Luva Completa) | Destaque Logístico (Brasília - DF) |
 | :--- | :---: | :---: | :--- |
-| **Placa Universal / Breakouts (Opção B)** | **R$ 255,24** | **R$ 437,22** | Breakouts Qwiic (AliExpress), Perfboard (Eletrogate/DF 2-3d), ESP32 DevKit V1 (RoboCore 2-3d) |
-| **PCB Customizada SMD (Opção A)** | **R$ 346,81** | **R$ 450,47** | CIs TLV493D-A1B6 (DigiKey), ESP32-WROOM-32U SMD (RoboCore), PCB lote JLCPCB, N52 Full (24-48h) |
+| **Placa Universal / Breakouts (Opção B)** | **R$ 248,24** | **R$ 430,22** | Breakouts Qwiic (AliExpress), Perfboard/1N4148/ERM (Eletrogate / Contato PRO DF), ESP32 DevKit V1 (RoboCore 2-3d) |
+| **PCB Customizada SMD (Opção A)** | **R$ 339,81** | **R$ 453,47** | CIs TLV493D-A1B6 (DigiKey), NDS7002A/ESP32-WROOM-32U/N52 (ML Full 24-48h), PCB lote JLCPCB |
 
 *Planilhas orçamentárias disponíveis no repositório:*
 - [`BOM/BOM.xlsx`](BOM/BOM.xlsx): Planilha executiva oficial com 4 cenários dinâmicos, cards de KPI, rateio por subsistema e caderno de notas técnicas.
