@@ -116,11 +116,15 @@ A lista de materiais foi atualizada para a **versão 4.1**, com links diretos ve
 │   ├── Eflesh - Preparado2.0.3mf                           # Projeto 3MF preparado para fatiamento/impressão em TPU 95A
 │   ├── Eflesh Adaptado com imã N52.jpg                     # Registro visual da adaptação com ímã de neodímio N52
 │   └── Suporte TLV493D.png                                 # Imagem/referência do suporte para o magnetômetro TLV493D
-├── docs/
+├── docs/                                                   # Documentação técnica e biblioteca bibliográfica consolidada
+│   ├── README.md                                           # Índice completo dos artigos (01–20), TCCs e referências
 │   ├── PROJETO_PIBIT.md                                    # Proposta técnica e registro detalhado de decisões
 │   ├── Catalogo_Fontes_PIBIT.xlsx                          # Catálogo com 99 fontes bibliográficas categorizadas
 │   ├── Revisão Bibliográfica — eFlesh miniaturizado...pdf   # Síntese bibliográfica e funil temático (13 páginas)
-│   └── Roteiro de estudo MLP para o PIBIT.pdf              # Roteiro de capacitação em 4 semanas (MLP e regressão)
+│   ├── Roteiro de estudo MLP para o PIBIT.pdf              # Roteiro de capacitação em 4 semanas (MLP e regressão)
+│   ├── Artigos/                                            # 20 artigos científicos numerados (PDFs ignorados no Git)
+│   ├── TCC_e_Dissertacoes/                                 # 3 trabalhos acadêmicos numerados (PDFs ignorados no Git)
+│   └── Livros_Referencia/                                  # Livros-texto de apoio (PDFs ignorados no Git)
 ├── src/                                                    # Código-fonte e testes de bancada (disponível também como scr/)
 │   ├── Sensor_ERM/                                         # Testes do atuador vibrotátil ERM via PWM
 │   │   ├── test_erm_pwm.ino                                # Firmware de teste (rampas e padrões hápticos)
@@ -135,7 +139,6 @@ A lista de materiais foi atualizada para a **versão 4.1**, com links diretos ve
 │   ├── siglas.tex                                          # Lista dinâmica de abreviaturas e siglas (pacote acro)
 │   ├── secoes/                                             # Capítulos do relatório (00-resumo a 08-apêndices)
 │   └── LEIAME.md                                           # Guia de compilação no Overleaf e orientações de escrita
-├── Domunetos e Artigos/                                    # Teses e artigos de apoio (PDFs pesados ignorados no Git)
 ├── .gitignore                                              # Proteção contra binários pesados e temporários
 ├── LICENSE                                                 # Licença MIT
 └── README.md                                               # Este documento
